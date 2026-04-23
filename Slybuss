@@ -1,0 +1,9 @@
+Module 1 — PyTorch Fundamentals and Tensors. Core tensor operations, creation, manipulation, indexing, reshaping. Understanding how PyTorch represents data, GPU vs CPU tensors, and tensor math. This is the foundation everything else builds on.
+Module 2 — Autograd and Automatic Differentiation. How PyTorch's autograd engine works, computational graphs, gradient computation, requires_grad, backward(), and understanding the chain rule as implemented by PyTorch.
+Module 3 — Building Neural Networks with torch.nn. Using the nn.Module class, defining layers (Linear, Conv2d, etc.), the forward() method, model architecture patterns, and parameter management.
+Module 4 — Datasets and DataLoaders. PyTorch's data pipeline — Dataset, DataLoader, transforms, batching, shuffling, and preprocessing. How to create custom datasets and handle different data types.
+Module 5 — Training Loop and Optimization. The core training loop — forward pass, loss computation, backward pass, optimizer step. Understanding optimizers (SGD, Adam), loss functions (CrossEntropy, MSE), and learning rate scheduling.
+Module 6 — Model Evaluation and Metrics. Evaluating model performance, train/validation/test splits, accuracy, precision, recall, overfitting detection, and using torch.no_grad() for inference.
+Module 7 — Convolutional Neural Networks (CNNs). Building CNNs for computer vision tasks, understanding convolution operations, pooling, feature maps, and common architectures.
+Module 8 — Transfer Learning and Finetuning. Using pretrained models from torchvision.models, freezing layers, replacing classifier heads, and finetuning strategies for domain-specific tasks.
+Module 9 — Model Saving, Loading, and Deployment. torch.save(), state_dict, torch.jit (TorchScript), exporting with torch.export(), and preparing models for production deployment.
